@@ -73,7 +73,7 @@ On my own time I built a [3D portfolio](https://github.com/marcelo-aguilar/Porti
   </tr>
   <tr>
     <td><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,gitlab,linux,npm,vite,jest,postman,vercel,vscode" alt="Git, GitHub, GitLab, Linux, npm, Vite, Jest, Postman, Vercel, VS Code"/></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,gitlab,linux,npm,vite,jest,postman,vercel,docker" alt="Git, GitHub, GitLab, Linux, npm, Vite, Jest, Postman, Vercel, VS Code"/></td>
   </tr>
 </table>
 
